@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "Ranked LMS",
+  "version": "1.0",
+  "description": "Displays your KIU LMS GPA as a League of Legends rank.",
+  "permissions": [],
+  "host_permissions": [
+    "*://lms.kiu.edu.ge/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://lms.kiu.edu.ge/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "style.css"
+      ]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "images/*.png",
+        "fonts/*.ttf"
+      ],
+      "matches": [
+        "*://lms.kiu.edu.ge/*"
+      ]
+    }
+  ]
+}

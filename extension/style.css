@@ -1,0 +1,34 @@
+@font-face {
+  font-family: "Beaufort";
+  src: url("fonts/Beaufort-Bold.ttf") format("truetype");
+}
+
+.ranked-lms-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: "Beaufort", sans-serif;
+  color: rgb(76, 76, 76);
+}
+
+.ranked-lms-container img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  margin-bottom: 10px;
+  transform: scale(1.2);
+}
+
+.ranked-lms-rank-name {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.ranked-lms-lp {
+  font-size: 12px;
+  line-height: 25px;
+  color: rgb(31, 31, 31);
+
+}
