@@ -15,3 +15,4 @@
 3.  Click "This Firefox" on the left.
 4.  Click "Load Temporary Add-on...".
 5.  Select the `manifest.json` file inside the `extension` directory.
+
